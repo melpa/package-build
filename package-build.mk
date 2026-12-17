@@ -151,7 +151,11 @@ fetch:
 
 build-channels:
 	$(Q)for channel in $(CHANNELS); do\
-	  NOFETCH=$${NOFETCH=$(NOFETCH)} CHANNEL=$$channel $(MAKE) build-channel\
+	  BUILD_PACKAGES="$(BUILD_PACKAGES)"\
+	  BUILD_TARGETS="$(BUILD_TARGETS)"\
+	  NOERROR=$(NOERROR)\
+	  NOFETCH=$${NOFETCH=$(NOFETCH)}\
+	  CHANNEL=$$channel $(MAKE) build-channel\
 	  && NOFETCH=t;\
 	done
 
