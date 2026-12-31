@@ -137,7 +137,7 @@ Inject the \"separator\" \".0\" in between the VERSION and the
 COUNT to sufficiently decrease the odds that the version for a
 future release is smaller than the version for this snapshot.
 
-(Ideally Emacs would not only support \"pre-releases\" but also
+\(Ideally Emacs would not only support \"pre-releases\" but also
 \"post-releases\".  If that were the case, we could use something
 like \"1.0-git42\", for a commit that comes 42 commits after the
 tag \"1.0\".  But as it is implemented in `version<' et al.,
@@ -152,7 +152,7 @@ release is smaller than the snapshot.  Of course the next release
 after \"1.0\" could also be \"1.0.0.1\" (or \"1.0.0.0.0.0.1\" for
 that matter) but that is much less likely.
 
-(We could use the separator \".1-snapshot\" to be absolutely sure
+\(We could use the separator \".1-snapshot\" to be absolutely sure
 that a future release is always greater than a snapshot, but that
 is disgustingly long.  Note that we could not use the shorter
 \".0-git\" because `version-to-list' encodes both -snapshot and
