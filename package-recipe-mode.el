@@ -2,7 +2,7 @@
 
 ;; Copyright (C) 2011-2021 Donald Ephraim Curtis
 ;; Copyright (C) 2012-2021 Steve Purcell
-;; Copyright (C) 2016-2026 Jonas Bernoulli
+;; Copyright (C) 2016-2027 Jonas Bernoulli
 
 ;; Author: Donald Ephraim Curtis <dcurtis@milkbox.net>
 ;; Maintainer: Jonas Bernoulli <jonas@bernoulli.dev>

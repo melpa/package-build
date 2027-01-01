@@ -2,7 +2,7 @@
 
 ;; Copyright (C) 2011-2021 Donald Ephraim Curtis
 ;; Copyright (C) 2012-2021 Steve Purcell
-;; Copyright (C) 2016-2026 Jonas Bernoulli
+;; Copyright (C) 2016-2027 Jonas Bernoulli
 
 ;; Author: Donald Ephraim Curtis <dcurtis@milkbox.net>
 ;;     Steve Purcell <steve@sanityinc.com>
@@ -11,7 +11,7 @@
 ;; Homepage: https://github.com/melpa/package-build
 ;; Keywords: maint tools
 
-;; Package-Version: 5.1.1
+;; Package-Version: 5.1.2
 ;; Package-Requires: (
 ;;     (emacs  "29.1")
 ;;     (compat "31.1"))

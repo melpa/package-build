@@ -2,7 +2,7 @@
 
 ;; Copyright (C) 2011-2021 Donald Ephraim Curtis
 ;; Copyright (C) 2012-2021 Steve Purcell
-;; Copyright (C) 2018-2026 Jonas Bernoulli
+;; Copyright (C) 2018-2027 Jonas Bernoulli
 ;; Copyright (C) 2021-2023 Free Software Foundation, Inc.
 
 ;; Author: Jonas Bernoulli <jonas@bernoulli.dev>

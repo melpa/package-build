@@ -1,6 +1,6 @@
 ;;; package-recipe.el --- Package recipes as EIEIO objects  -*- lexical-binding:t; coding:utf-8 -*-
 
-;; Copyright (C) 2018-2026 Jonas Bernoulli
+;; Copyright (C) 2018-2027 Jonas Bernoulli
 
 ;; Author: Jonas Bernoulli <jonas@bernoulli.dev>
 ;; Maintainer: Jonas Bernoulli <jonas@bernoulli.dev>

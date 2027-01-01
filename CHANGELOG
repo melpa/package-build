@@ -1,4 +1,9 @@
 # -*- mode: org -*-
+* v5.1.2     2027-01-01
+
+- ~package-build--write-badge-image~ no longer appends "-badge" to the
+  filename provided as an argument.  238bfe6
+
 * v5.1.1     2026-11-01
 
 - The ~page~ make target now passes along the value of ~ELPA_STEM~, which
